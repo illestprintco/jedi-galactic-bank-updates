@@ -1,0 +1,30 @@
+name: Publish verified Windows installer
+on:
+  push:
+    branches: [main]
+    paths: ['version.json', '.github/workflows/publish.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify package and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(jq -r .version version.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          file="JediGalacticBank-$version.exe"
+          cat "packages/$version/"part?? > "$file"
+          test "$(stat -c %s "$file")" = "$(jq -r .size version.json)"
+          echo "$(jq -r .sha256 version.json)  $file" | sha256sum --check
+          gh release create "v$version" "$file" version.json --target "$GITHUB_SHA" --title "Jedi Galactic Bank v$version" --notes-file README.md --latest
+          mkdir verify
+          gh release download "v$version" -D verify
+          cmp version.json verify/version.json
+          cmp "$file" "verify/$file"

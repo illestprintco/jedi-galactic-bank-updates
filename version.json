@@ -1,0 +1,6 @@
+{
+  "version": "0.10.0",
+  "notes": "Standalone Windows x64 installer, parent account adjustments, backup and restore, and anonymous HTTPS updates.",
+  "size": 9675272,
+  "sha256": "2fe3f9f5a1bb4c2f95cd45ebab13d82fa6c3a404d66759f0db6b634e0bcdbc42"
+}
