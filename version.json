@@ -1,6 +1,6 @@
 {
-  "version": "0.10.1",
-  "notes": "Galactic Discovery Wheel, account editing, backups and verified automatic restart with rollback.",
-  "size": 9728260,
-  "sha256": "697d0b29d952ac2054bde52953ce382c6da99f96225eec17a7dbf7562534a2ae"
+  "version": "0.10.2",
+  "notes": "Parents can remove shelf books, individual readings, or both while keeping rewards and XP.",
+  "size": 9726817,
+  "sha256": "494cafad32221bd932d8a11507ae1637b46af547f5ada7ab6d99914983464143"
 }
