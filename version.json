@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "notes": "Standalone Windows x64 installer, parent account adjustments, backup and restore, and anonymous HTTPS updates.",
-  "size": 9675272,
-  "sha256": "2fe3f9f5a1bb4c2f95cd45ebab13d82fa6c3a404d66759f0db6b634e0bcdbc42"
+  "version": "0.10.1",
+  "notes": "Galactic Discovery Wheel, account editing, backups and verified automatic restart with rollback.",
+  "size": 9728260,
+  "sha256": "697d0b29d952ac2054bde52953ce382c6da99f96225eec17a7dbf7562534a2ae"
 }
