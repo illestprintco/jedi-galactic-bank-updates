@@ -1,6 +1,6 @@
 {
-  "version": "0.10.3",
-  "notes": "Record cash deposits in Parent \u2192 ATM. Preview CAD and credits, confirm and get a receipt. No XP awarded.",
-  "size": 9727408,
-  "sha256": "3ffea3a0e23383810020aa2e16dc001cfa1c42c1e9b6d047ee6efc54ce14f7bb"
+  "version": "0.10.4",
+  "notes": "Browse affordable toys alongside gift cards. Parents can add toys and set family prices.",
+  "size": 9729663,
+  "sha256": "9e9cbce0d09cf8ea61920fc933d3f3f784ce5eab37eeb2555727c1d85e0670f9"
 }
