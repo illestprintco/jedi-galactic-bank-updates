@@ -1,6 +1,6 @@
 {
-  "version": "0.10.2",
-  "notes": "Parents can remove shelf books, individual readings, or both while keeping rewards and XP.",
-  "size": 9726817,
-  "sha256": "494cafad32221bd932d8a11507ae1637b46af547f5ada7ab6d99914983464143"
+  "version": "0.10.3",
+  "notes": "Record cash deposits in Parent \u2192 ATM. Preview CAD and credits, confirm and get a receipt. No XP awarded.",
+  "size": 9727408,
+  "sha256": "3ffea3a0e23383810020aa2e16dc001cfa1c42c1e9b6d047ee6efc54ce14f7bb"
 }
